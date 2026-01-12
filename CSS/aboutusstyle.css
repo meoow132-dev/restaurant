@@ -1,0 +1,68 @@
+body {
+    background: linear-gradient(rgb(255, 200, 48), rgb(81, 81, 81));
+    
+    background-repeat: no-repeat;
+}
+.Rname {
+    background-image: url(/images/headerbackground.jpg);
+    height: 250px;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-align: left;
+    color: white;
+    padding-left: 20px;
+    padding: 100px;
+    position: relative;
+    z-index: 1;
+}
+.firsttext {
+    text-align: center;
+    color: gold;
+    font-size: 20px;
+    text-shadow: 10px 10px 5px rgba(0, 0, 0, 0.644);
+}
+.aboutimg1 {
+     height: 250px;
+     border: 5px solid gold;
+     border-radius: 20px;
+}
+.secondtext {
+    text-align: center;
+    color: rgb(182, 182, 182);
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.644);
+    width: 250px;
+    margin: auto;
+}
+.navbar ul {
+    list-style-type: none;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0);
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    transform: translateY(-64px);
+    width: 100%;
+    z-index: 2;
+}
+.navbar a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: block;
+    padding: 10px 35px;
+    text-align: center;
+    display: flex;
+}
+.navbar a:hover {
+    background-color: hsla(0, 0%, 73%, 0.295);
+    font-size: 110%;
+    text-decoration: underline;
+}
+.navbar a:active {
+    background-color: hsla(0, 0%, 73%, 0.495);
+}
+.navbar li {
+    float: left;
+}

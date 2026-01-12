@@ -1,0 +1,106 @@
+body {
+    background: linear-gradient(red, yellow);
+}
+.Rname {
+    background-image: url(/images/headerbackground.jpg);
+    height: 250px;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-align: left;
+    color: white;
+    padding-left: 20px;
+    padding: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.menunavbar ul{
+    list-style-type: none;
+    background-color: rgba(128, 128, 128, 0);
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    z-index: 2;
+    gap: 30px;
+    flex-direction: column;
+}
+.menunavbar a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: block;
+    padding: 100px 40px;
+    display: flex;
+    border-radius: 20px;
+    font-size: 20px;
+}
+.menunavbar a:hover {
+    background-color: hsla(0, 0%, 29%, 0.294);
+    font-size: 200%;
+    text-decoration: underline;
+    animation: 10ms ahoverEffect;
+}
+@keyframes ahoverEffect {
+    0% {font-size: 100%;}
+    25% {font-size: 125%;}
+    50% {font-size: 150%;}
+    75% {font-size: 175%;}
+    100% {font-size: 200%;}
+}
+.menu1, .menu2, .menu3, .menu4 {
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 10px 10px 5px rgba(76, 76, 76, 0.311);
+    border-radius: 20px;
+    border: 5px solid white;
+}
+.menu1 {
+    background-image: url(/images/pizza.jpg);
+    
+}
+.menu2 {
+    background-image: url(/images/burger.jpg);
+    
+}
+.menu3 {
+    background-image: url(/images/pasta.jpg);
+    
+}
+.menu4 {
+    background-image: url(/images/salad.jpg);
+    
+}
+.navbar ul {
+    list-style-type: none;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0);
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    transform: translateY(-64px);
+    width: 100%;
+    z-index: 2;
+}
+.navbar a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: block;
+    padding: 10px 35px;
+    text-align: center;
+    display: flex;
+}
+.navbar a:hover {
+    background-color: hsla(0, 0%, 73%, 0.295);
+    font-size: 110%;
+    text-decoration: underline;
+}
+.navbar a:active {
+    background-color: hsla(0, 0%, 73%, 0.495);
+}
+.navbar li {
+    float: left;
+}
